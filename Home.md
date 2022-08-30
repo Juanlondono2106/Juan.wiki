@@ -12,4 +12,4 @@ PLANTEAMIENTO DEL PROBLEMA, OBJETIVOS DEL PROYECTO Y METODOLOGÍA:
 ![](https://sendeyo.com/updownload/file/script/3da12a5d1943731511bb4be445f05c23.webp)
 ![](https://sendeyo.com/updownload/file/script/716b848c706a4c745a30c4b21fbe3d51.webp)
 ![](https://sendeyo.com/updownload/file/script/af57bf812d862c233dab3949d189699a.webp)
-![](https://sendeyo.com/updownload/file/script/0eed8958970ffea403c50489a034c12f.webp
+![](https://sendeyo.com/updownload/file/script/0eed8958970ffea403c50489a034c12f.webp)
